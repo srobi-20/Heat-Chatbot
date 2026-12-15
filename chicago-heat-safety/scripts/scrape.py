@@ -49,8 +49,13 @@ def scrape_one(source: dict) -> dict | None:
     )
     resp.raise_for_status()
 
+    # Markdown output keeps headings (## ...) and lists, which the chunker uses.
     text = trafilatura.extract(
-        resp.text, include_comments=False, include_tables=True, favor_precision=True
+        resp.text,
+        output_format="markdown",
+        include_comments=False,
+        include_tables=True,
+        favor_precision=True,
     )
     meta = trafilatura.extract_metadata(resp.text)
     if not text:
@@ -114,7 +119,10 @@ def load_manual_sources(manual_dir: Path = MANUAL_DIR) -> list[dict]:
 
 
 def save(doc: dict) -> None:
-    (OUT_DIR / f"{doc['id']}.json").write_text(json.dumps(doc, indent=2, ensure_ascii=False))
+    (OUT_DIR / f"{doc['id']}.json").write_text(
+        json.dumps(doc, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
 
 
 def main() -> None:
