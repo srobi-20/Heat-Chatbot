@@ -1,0 +1,83 @@
+# Allowlist of trusted sources for the Chicago heat safety chatbot.
+# Verify every URL loads before scraping; agency sites reorganize often.
+# Fields: id (output filename), org, scope (national | illinois | chicago), url
+sources:
+
+  # ---- Chicago (local) ----
+  # chicago.gov returns 403 Forbidden to automated requests, so these pages are
+  # copied BY HAND into manual/ (see manual/_TEMPLATE.md) instead of scraped.
+  # Pages to copy (both confirmed working in a browser):
+  #   1. chicago-oemc-beat-the-heat
+  #      https://www.chicago.gov/city/en/depts/oem/supp_info/MediaToolKits0/BeattheHeat.html
+  #   2. chicago-oemc-severe-weather
+  #      https://chicago.gov/city/en/depts/oem/supp_info/severe-weather-public-safety.html
+  # Dropped (dead links): DFSS "dfss_cooling_centers.html" and the April 2026
+  # "Preparingforsummerweather2026.html" press release. If you want that
+  # press release, look for it in the OEMC news list on chicago.gov.
+
+  # ---- Illinois ----
+  - id: idph-hot-weather
+    org: Illinois Department of Public Health
+    scope: illinois
+    url: https://dph.illinois.gov/topics-services/environmental-health-protection/hot-weather.html
+
+  - id: illinois-heat-wave-release-2026
+    org: Illinois Emergency Management Agency and Office of Homeland Security
+    scope: illinois
+    url: https://ready.illinois.gov/news-releases/062826.html   # June 2026 news release; time-bound, keep its date
+
+  # ---- National: core guidance ----
+  - id: nws-heat-safety
+    org: National Weather Service
+    scope: national
+    url: https://www.weather.gov/safety/heat
+
+  - id: cdc-heat-about
+    org: CDC
+    scope: national
+    url: https://www.cdc.gov/heat-health/about/index.html
+
+  - id: ready-gov-heat
+    org: Ready.gov (FEMA)
+    scope: national
+    url: https://www.ready.gov/heat
+
+  # ---- National: higher-risk groups ----
+  - id: cdc-heat-chronic-conditions
+    org: CDC
+    scope: national
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-chronic-conditions.html
+
+  - id: cdc-heat-older-adults
+    org: CDC
+    scope: national
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-older-adults-aged-65.html
+
+  - id: cdc-heat-children
+    org: CDC
+    scope: national
+    url: https://www.cdc.gov/heat-health/risk-factors/infants-and-children.html
+
+  - id: cdc-heat-pregnancy
+    org: CDC
+    scope: national
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-pregnancy.html
+
+  - id: cdc-heat-outdoor-workers
+    org: CDC
+    scope: national
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+
+# ---- Parked for later (narrow, workplace-focused, or low text value) ----
+#  - id: heat-gov                      # landing page; find specific pages instead
+#    url: https://www.heat.gov/
+#  - id: cdc-heat-low-income
+#    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-low-income.html
+#  - id: niosh-reproductive-health
+#    url: https://www.cdc.gov/niosh/reproductive-health/prevention/heat.html
+#  - id: niosh-heat-stress-2021
+#    url: https://www.cdc.gov/niosh/bulletin/2021/heat-stress.html
+#  - id: niosh-heat-illness-2011      # old (2011); check date before using
+#    url: https://www.cdc.gov/niosh/bulletin/2011/heat2.html
+#  - id: redcross-extreme-heat        # robots.txt blocked automated access; respect that
+#    url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/extreme-heat-safety.html

@@ -1,0 +1,342 @@
+[
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Daley College",
+    "hours_of_operation": "M-F 8am-8pm; Sat 9am-3pm; Closed Sun; Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "7500 S. Pulaski",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60652",
+    "phone": "773-838-7500",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.72219,
+        41.75731
+      ]
+    }
+  },
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Harold Washington College",
+    "hours_of_operation": "M-F 8am-8pm; Sat 8am-4pm; Closed Sun; Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "30 E. Lake St.",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60601",
+    "phone": "312-553-5600",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.62686,
+        41.88576
+      ]
+    }
+  },
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Kennedy-King College",
+    "hours_of_operation": "M-F 8am-8pm; Sat-Sun 8am-4pm; Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "740 W. 63rd Street",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60621",
+    "phone": "773-602-5000",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.64397,
+        41.77979
+      ]
+    }
+  },
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Malcolm X College",
+    "hours_of_operation": "M-F 8am-8pm; Sat-Sun 8am-5 pm: Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "1900 W. Jackson",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60612",
+    "phone": "312-850-7000",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.6751,
+        41.87749
+      ]
+    }
+  },
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Olive-Harvey College",
+    "hours_of_operation": "M-F 9am-8pm; Sat 9am-5pm; Closed Sun; Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "10001 S Woodlawn Ave",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60628",
+    "phone": "773-291-6100",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.59036,
+        41.71109
+      ]
+    }
+  },
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Truman College",
+    "hours_of_operation": "M-F 8am-9pm; Sat 8am-4pm; Closed Sun; Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "1145 W. Wilson Ave",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60640",
+    "phone": "773-907-4000",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.65958,
+        41.9651
+      ]
+    }
+  },
+  {
+    "site_type": "Chicago Community College",
+    "site_name": "Wright College",
+    "hours_of_operation": "M-F 8am-7pm; Sat 8am-2pm; Closed Sun; Holiday Closures: 5/25/26, 6/19/26. 7/3/26, 7/4/26, 9/7/26",
+    "address": "4300 N. Narragansett Ave",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60634",
+    "phone": "773-777-7900",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.78765,
+        41.95832
+      ]
+    }
+  },
+  {
+    "site_type": "Community Service Center",
+    "site_name": "Garfield Center",
+    "hours_of_operation": "M-F 9am-5pm; Sunday 7/26 9am-5pm",
+    "address": "10 S. Kedzie Avenue",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60612",
+    "phone": "312-746-5400",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.70659,
+        41.88
+      ]
+    }
+  },
+  {
+    "site_type": "Community Service Center",
+    "site_name": "Trina Davila Center",
+    "hours_of_operation": "M-F 9am-5pm",
+    "address": "4312 W. North Avenue",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60639",
+    "phone": "312-744-2014",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.73428,
+        41.91003
+      ]
+    }
+  },
+  {
+    "site_type": "Community Service Center",
+    "site_name": "North Area Center",
+    "hours_of_operation": "M-F 9am-5pm",
+    "address": "845 W. Wilson Avenue",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60640",
+    "phone": "312-744-2580",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.65195,
+        41.96548
+      ]
+    }
+  },
+  {
+    "site_type": "Community Service Center",
+    "site_name": "South Chicago Center",
+    "hours_of_operation": "M-F 9am-5pm",
+    "address": "8650 S. Commercial Avenue",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60617",
+    "phone": "312-747-0500",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.55183,
+        41.73775
+      ]
+    }
+  },
+  {
+    "site_type": "Community Service Center",
+    "site_name": "Auburn Gresham Center",
+    "hours_of_operation": "M-F 9am-5pm",
+    "address": "1140 W. 79th Street",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60620",
+    "phone": "312-747-0200",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.65291,
+        41.7505
+      ]
+    }
+  },
+  {
+    "site_type": "Community Service Center",
+    "site_name": "King Center",
+    "hours_of_operation": "M-F 9am-5pm",
+    "address": "4314 S. Cottage Grove",
+    "city": "Chicago",
+    "state": "IL",
+    "zip": "60653",
+    "phone": "312-747-2300",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.60706,
+        41.81596
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Pullman",
+    "hours_of_operation": "M, W: 10AM-6PM;  TU, TH: 12PM-8PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "11001 S. Indiana Avenue",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60628",
+    "phone": "(312) 747-2033",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.61829,
+        41.69437
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Chicago Bee",
+    "hours_of_operation": "M, W: 12PM-8PM; TU, TH: 10AM-6PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "3647 S. State Street",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60609",
+    "phone": "(312) 747-6872",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.62649,
+        41.82815
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Vodak-East Side",
+    "hours_of_operation": "M, W: 12PM-8PM; TU, TH: 10AM-6PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "3710 E. 106th Street",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60617",
+    "phone": "(312) 747-5500",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.53348,
+        41.703
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Logan Square",
+    "hours_of_operation": "M, W: 10AM-6PM;  TU, TH: 12PM-8PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "3030 W. Fullerton Avenue",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60647",
+    "phone": "(312) 744-5295",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.70341,
+        41.92476
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Lozano",
+    "hours_of_operation": "M, W: 10AM-6PM;  TU, TH: 12PM-8PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "1805 S. Loomis Street",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60608",
+    "phone": "(312) 746-4329",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.66093,
+        41.85719
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Blackstone",
+    "hours_of_operation": "M, W: 12PM-8PM; TU, TH: 10AM-6PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "4904 S. Lake Park Avenue",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60615",
+    "phone": "(312) 747-0511",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.59046,
+        41.80606
+      ]
+    }
+  },
+  {
+    "site_type": "Library",
+    "site_name": "Merlo",
+    "hours_of_operation": "M, W: 12PM-8PM; TU, TH: 10AM-6PM; F, SA: 9AM-5PM; SU: 1PM-5PM",
+    "address": "644 W. Belmont Avenue",
+    "city": "CHICAGO",
+    "state": "IL",
+    "zip": "60657",
+    "phone": "(312) 744-1139",
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        -87.64627,
+        41.94004
+      ]
+    }
+  }
+]
